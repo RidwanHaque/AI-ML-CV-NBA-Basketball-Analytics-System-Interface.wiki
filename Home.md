@@ -79,11 +79,11 @@ orig_img: array([[[ 24,  19,  25],
         [ 33,  33,  40],
         [ 33,  33,  40]]], shape=(720, 1280, 3), dtype=uint8)
 
-model.predict
+model.predict (object detection)
 
 <img width="626" height="244" alt="image" src="https://github.com/user-attachments/assets/54b95f12-4648-49a0-b877-06d3dd289543" />
 
-model.track (allows us to track player objects and shows their id)
+model.track (allows us to track player objects and shows their id) (object tracking)
 
 <img width="927" height="259" alt="image" src="https://github.com/user-attachments/assets/1664c76a-8371-48a6-b1aa-14242b4d3de1" />
 
