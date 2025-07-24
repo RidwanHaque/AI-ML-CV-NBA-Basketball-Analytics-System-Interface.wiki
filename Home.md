@@ -17,3 +17,7 @@ each frame/image has labels for bounding boxes. class id for object identificati
 
 ![image](https://github.com/user-attachments/assets/c3f424a2-a282-4856-ac4c-47465d833b1a)
 
+
+
+
+keypoint detection and segmentation mask detection 
