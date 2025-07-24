@@ -78,23 +78,4 @@ orig_img: array([[[ 24,  19,  25],
         [ 33,  33,  40],
         [ 33,  33,  40],
         [ 33,  33,  40]]], shape=(720, 1280, 3), dtype=uint8)
-orig_shape: (720, 1280)
-path: 'C:\\Users\\rhaque34\\Documents\\Internship Search\\Portfolio Projects\\BasketBall ML-AI Analysis System\\input_videos\\video_1.mp4'
-probs: None
-save_dir: 'runs\\detect\\predict3'
-speed: {'preprocess': 2.344299995456822, 'inference': 594.4825000042329, 'postprocess': 1.3630000030389056}]
-======================
-ultralytics.engine.results.Boxes object with attributes:
-
-cls: tensor([6.])
-conf: tensor([0.9501])
-data: tensor([[9.3521e+02, 5.6296e+02, 1.1890e+03, 6.3478e+02, 9.5012e-01, 6.0000e+00]])
-id: None
-is_track: False
-orig_shape: (720, 1280)
-shape: torch.Size([1, 6])
-xywh: tensor([[1062.1158,  598.8727,  253.8120,   71.8228]])
-xywhn: tensor([[0.8298, 0.8318, 0.1983, 0.0998]])
-xyxy: tensor([[ 935.2098,  562.9613, 1189.0219,  634.7841]])
-xyxyn: tensor([[0.7306, 0.7819, 0.9289, 0.8816]])
-ultralytics.engine.results.Boxes object with attributes:
+<img width="626" height="244" alt="image" src="https://github.com/user-attachments/assets/54b95f12-4648-49a0-b877-06d3dd289543" />
